@@ -96,7 +96,6 @@
 | 工具 | 描述 | 开源 |
 |------|------|------|
 | [Everything](https://voidtools.com) | Windows 文件秒搜 |  |
-| [Flow Launcher](https://flowlauncher.com) | Windows 快速启动工具 | 🔓 |
 | [Scoop](https://scoop.sh) | Windows 命令行包管理器 | 🔓 |
 | [CrystalDiskInfo](https://crystalmark.info/en/software/crystaldiskinfo/) | 硬盘健康状态与 S.M.A.R.T. 监控工具 | 🔓 |
 | [ShareX](https://getsharex.com) | 功能最强的开源截图录屏工具，支持几十种上传目标与工作流自动化 | 🔓 |
