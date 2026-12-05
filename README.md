@@ -99,6 +99,13 @@
 | [Excalidraw](https://excalidraw.com) | 手绘风格白板工具 | 🔓 |
 | [ray.so](https://ray.so/) | Vercel团队出品的代码截图生成工具，支持多主题渐变背景，可直接导出PNG/SVG | 🔓 |
 
+## 🎮 游戏开发
+
+| 工具 | 描述 | 开源 |
+|------|------|------|
+| [Godot](https://godotengine.org/) | 开源跨平台游戏引擎，支持 2D/3D，轻量易上手，MIT 协议 | 🔓 |
+| [Open Source Games](https://github.com/bobeff/open-source-games) | 开源游戏精选清单，含 OpenTTD、OpenRCT2 等经典游戏的开源复刻，按类型分类 | 🔓 |
+
 ## ⚙️ 系统工具
 
 | 工具 | 描述 | 开源 |
