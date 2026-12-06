@@ -67,6 +67,7 @@
 |------|------|------|
 | [mpv](https://mpv.io) | 轻量高性能的命令行视频播放器，支持脚本扩展，GPU 解码，几乎兼容所有格式 | 🔓 |
 | [Screenbox](https://github.com/huynhsontung/Screenbox) | 基于 libVLC 的现代 Windows 视频播放器，界面简洁流畅，支持网络串流 | 🔓 |
+| [Transub Player](https://github.com/dlsandy/Transub-Player) | Windows 播放器，边播边用本地 Whisper 生成字幕，支持中日韩英互译与双语切换 |  |
 
 ## 🎨 图像处理
 
