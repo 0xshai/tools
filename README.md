@@ -83,6 +83,13 @@
 | [JarkViewer](https://github.com/jark006/JarkViewer) | 轻量快速的 Windows 看图工具，支持 HEIC/AVIF/JXL/RAW 与实况照片，单文件免安装 | 🔓 |
 | [Lap](https://github.com/julyx10/lap) | 本地优先的开源相册管理工具，基于 Tauri + Rust，AI 搜索/人脸聚类/智能标签均在本地运行，无需上传云端，支持 60+ 图片/RAW/视频格式，适合十万级大库 | 🔓 |
 
+## 📷 摄影工具
+
+| 工具 | 描述 | 开源 |
+|------|------|------|
+| [DOF Simulator](https://dofsimulator.net/en/) | 景深与背景虚化模拟器,支持多种相机镜头组合与散景效果预览 |  |
+| [Depth of Field Simulator](https://jherr.github.io/depth-of-field/) | 开源景深模拟器,可视化调整光圈焦距与距离 | 🔓 |
+
 ## 🎵 音乐创作
 
 | 工具 | 描述 | 开源 |
