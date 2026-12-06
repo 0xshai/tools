@@ -119,6 +119,9 @@
       url: https://github.com/huynhsontung/Screenbox
       desc: 基于 libVLC 的现代 Windows 视频播放器，界面简洁流畅，支持网络串流
       opensource: true
+    - name: Transub Player
+      url: https://github.com/dlsandy/Transub-Player
+      desc: Windows 播放器，边播边用本地 Whisper 生成字幕，支持中日韩英互译与双语切换
 - category: 图像处理
   icon: 🎨
   items:
