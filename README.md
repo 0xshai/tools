@@ -13,9 +13,6 @@
 | 工具 | 描述 | 开源 |
 |------|------|------|
 | [Zed](https://zed.dev/) | 轻量极速的现代代码编辑器 | 🔓 |
-| [WezTerm](https://wezfurlong.org/wezterm) | 高性能跨平台终端模拟器 | 🔓 |
-| [Lazygit](https://github.com/jesseduffield/lazygit) | 终端里的 Git 可视化工具 | 🔓 |
-| [Regex101](https://regex101.com) | 正则表达式在线调试，实时高亮匹配，支持多语言引擎 |  |
 | [MarkItDown](https://github.com/microsoft/markitdown) | 微软出品，将 PDF、Word、PPT、图片、音频等批量转换为 Markdown | 🔓 |
 | [fuck-u-code](https://github.com/Done-0/fuck-u-code) | 屎山代码检测器，七维度打分并生成毒舌点评报告，支持 14 种语言 | 🔓 |
 | [Maple Mono](https://font.subf.dev/) | 圆角连字编程字体，支持中英文 2:1 完美对齐（CN 版），Nerd Font 图标齐全 | 🔓 |
@@ -81,6 +78,7 @@
 | [Squoosh](https://squoosh.app) | Google 出品的在线图片压缩工具，实时对比画质与体积，本地处理不上传 | 🔓 |
 | [ImageMagick](https://imagemagick.org) | 命令行图片处理工具，批量转换格式、调整尺寸、压缩质量，功能全面 | 🔓 |
 | [PicView](https://picview.org) | 快速、轻量的开源看图工具，支持 RAW、AVIF、HEIC 等格式，可直接删除元数据 | 🔓 |
+| [JarkViewer](https://github.com/jark006/JarkViewer) | 轻量快速的 Windows 看图工具，支持 HEIC/AVIF/JXL/RAW 与实况照片，单文件免安装 | 🔓 |
 | [Lap](https://github.com/julyx10/lap) | 本地优先的开源相册管理工具，基于 Tauri + Rust，AI 搜索/人脸聚类/智能标签均在本地运行，无需上传云端，支持 60+ 图片/RAW/视频格式，适合十万级大库 | 🔓 |
 
 ## 🎵 音乐创作
