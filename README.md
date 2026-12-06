@@ -59,6 +59,7 @@
 | [HandBrake](https://handbrake.fr) | 开源视频转码压制工具，支持 AV1/H.265/H.264，跨平台免费 | 🔓 |
 | [MediaInfo](https://mediaarea.net/en/MediaInfo) | 视频与音频文件技术参数查看工具，编码、码率、色彩空间等信息一览无余 | 🔓 |
 | [Gyroflow](https://gyroflow.xyz) | 开源陀螺仪防抖工具，为动作相机视频提供云台级稳定处理 | 🔓 |
+| [Concat](https://github.com/jub0t/Concat) | 开源免费的 CapCut 替代品，无水印无账号，本地离线运行，支持多轨剪辑与本地自动字幕 | 🔓 |
 
 ## 🎞️ 视频播放
 
